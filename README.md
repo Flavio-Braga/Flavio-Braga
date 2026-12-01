@@ -3,9 +3,7 @@
 
 - 💼 I’m currently working as a **Salesforce Developer Intern**, building with **Apex, LWC, OmniStudio (Vlocity), OmniScript and Flow**
 
-- 🔭 I’m currently working on [Youtube Summarizer](https://github.com/Flavio-Braga/youtube-summarizer)
-
-- 🌱 I’m currently learning **Salesforce (Apex, LWC, OmniStudio), Python and Databases**
+- 🌱 I’m currently learning **Salesforce (Apex, LWC, OmniStudio)**
 
 - 👯 I’m looking to collaborate on **Salesforce and Back-end**
 
